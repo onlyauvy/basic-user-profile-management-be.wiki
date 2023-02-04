@@ -25,6 +25,10 @@
 	- old password*
 	- new password (with confirmation)*
 
+## DB tables
+1. User profile
+2. User session
+3. User access area
 
 ## Key exchange 
 * JWT preferred
